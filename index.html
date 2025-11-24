@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/asset/font/font-awesome-pro-v6-6.2.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="/asset/css/Responsive.css">
+    <link rel="stylesheet" href="/asset/css/main.css" />
+    <title>Dongshop</title>
+  </head>
+  <body>
+    <!-- Header Top (Black Bar) -->
+
+    <header class="header-top">
+      <div class="container">
+        <div class="logo">
+          <img src="/asset/picture/logo/logo.png" alt="Logo" />
+        </div>
+
+     <div class="search-bar">
+  <input
+    type="text"
+    class="search-input"
+    placeholder="Bạn đang tìm gì..."
+    id="searchInput"
+  />
+  <button class="search-btn"><i class="fa fa-search"></i></button>
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+
+        <div class="user-actions">
+          <a href="/Cuahang.html" class="action-item">
+            <i class="fa-regular fa-map-location-dot icon"></i>
+            Cửa hàng
+          </a>
+          <a href="/login.html" class="action-item">
+            <i class="fa-regular fa-user icon"></i>
+            Đăng nhập
+          </a>
+        <div class="cart-shopping">
+        <a href="#" class="action-item cart-icon header-item cart-icon-container" onclick="openCartModal()">
+            <i class="fa-regular fa-cart-shopping icon"></i>
+            <span class="cart-count cart-badge">2</span>
+            Giỏ hàng
+        </a>
+    </div>
+  
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="cartModal" onclick="closeCartModal(event)">
+        <div class="cart-modal" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h2 class="modal-title">GIỎ HÀNG</h2>
+                <button class="close-btn" onclick="closeCartModal()">&times;</button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <button class="remove-item">&times;</button>
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/60x60/8FBC8F/ffffff?text=Quần" alt="Quần Short">
+                        </div>
+                        <div class="item-details">
+                            <h4 class="item-name">Quần Short Nam ICONDENIM Linen Surface Cotton</h4>
+                            <p class="item-code">Rêu-0204 / 29</p>
+                            <div class="item-price">
+                                <span class="current-price">196,000₫</span>
+                                <span class="original-price">320,000₫</span>
+                            </div>
+                            <p class="item-quantity">x1</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <button class="remove-item">&times;</button>
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/60x60/FF6B6B/ffffff?text=Áo" alt="Áo Thun">
+                        </div>
+                        <div class="item-details">
+                            <h4 class="item-name">Áo Thun Nam ICONDENIM ft MARVEL Siblings Deadpool & Wolverine</h4>
+                            <p class="item-code">Đen-0455 / S</p>
+                            <div class="item-price">
+                                <span class="current-price">266,000₫</span>
+                                <span class="original-price">319,000₫</span>
+                            </div>
+                            <p class="item-quantity">x1</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="promotion-text">
+                    Bạn đang được <strong>Giảm 66K</strong>, mua thêm 862,000₫ nhận ngay mã giảm 166K!
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Tạm tính:</span>
+                    <span>1,137,000₫</span>
+                </div>
+                <div class="summary-row">
+                    <span>Giảm giá:</span>
+                    <span>333,000₫</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Tổng tiền:</span>
+                    <span>804,000₫</span>
+                </div>
+            </div>
+
+            <!-- Modal Actions -->
+            <div class="modal-actions">
+                <button class="btn btn-outline" onclick="closeCartModal()">CHỈNH SỬA GIỎ HÀNG</button>
+                <button class="btn btn-primary">THANH TOÁN</button>
+            </div>
+        </div>
+    </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+      <ul class="nav-menu">
+        <li>
+          <a href="#">
+            <span class="icon-pin"> </span>
+            HÀNG MỚI
+            <span class="new-tag">NEW</span>
+          </a>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#"> SẢN PHẨM <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Tất cả sản phẩm</a></li>
+            <li><a href="#">🔥 Hàng bán chạy</a></li>
+            <li class="has-submenu">
+              <a href="#">ÁO <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">Áo thun</a></li>
+                <li><a href="#">Áo polo</a></li>
+                <li><a href="#">Áo sơ mi</a></li>
+                <li><a href="#">Áo khoác</a></li>
+                <li><a href="#">Áo nỉ - Sweater</a></li>
+                <li><a href="#">Áo ba lỗ</a></li>
+                <li><a href="#">Áo hoodie</a></li>
+                <li><a href="#">Áo len</a></li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <a href="#">Quần <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">Quần JEAN</a></li>
+                <li><a href="#">QUẦN SHORT polo</a></li>
+                <li><a href="#">QUÀN TÂY</a></li>
+                <li><a href="#">QUẦN KAKI</a></li>
+                <li><a href="#">QUẦN DÀI</a></li>
+               
+              </ul>
+            </li>
+            <li><a href="#">Set quần áo</a></li>
+            <li><a href="#">Đồ lót - Boxer</a></li>
+            <li class="has-submenu">
+              <a href="#">Phụ kiện <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">NÓN</a></li>
+                <li><a href="#">MẮT KÍNH</a></li>
+                <li><a href="#">THẮT LƯNG</a></li>
+                <li><a href="#">BALO</a></li>
+                <li><a href="#">VÍ</a></li>
+                <li><a href="#">GIÀY DÉP</a></li>
+                <li><a href="#">VỚ</a></li>
+                
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#"> ÁO NAM <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Áo thun</a></li>
+                <li><a href="#">Áo polo</a></li>
+                <li><a href="#">Áo sơ mi</a></li>
+                <li><a href="#">Áo khoác</a></li>
+                <li><a href="#">Áo nỉ - Sweater</a></li>
+                <li><a href="#">Áo ba lỗ</a></li>
+                <li><a href="#">Áo hoodie</a></li>
+                <li><a href="#">Áo len</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#"> Quần nam <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Quần JEAN</a></li>
+                <li><a href="#">QUẦN SHORT polo</a></li>
+                <li><a href="#">QUÀN TÂY</a></li>
+                <li><a href="#">QUẦN KAKI</a></li>
+                <li><a href="#">QUẦN DÀI</a></li>
+               
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#"> Phụ kiện <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">NÓN</a></li>
+            <li><a href="#">MẮT KÍNH</a></li>
+            <li><a href="#">THẮT LƯNG</a></li>
+            <li><a href="#">BALO</a></li>
+            <li><a href="#">VÍ</a></li>
+            <li><a href="#">GIÀY DÉP</a></li>
+            <li><a href="#">VỚ</a></li>
+          </ul>
+        </li>
+       
+        <li>
+          <a href="/Tintuc.html"> TIN THỜI TRANG </a>
+        </li>
+      </ul>
+    </nav>
+    <!-- slide-banner -->
+    <section id="section-slideshow">
+      <div class="slideshow-container">
+        <div class="mySlides fade">
+          <img
+            src="https://file.hstatic.net/1000253775/file/banner_freeship_pc_721f2bc583514225baf331f0e2364960.jpg"
+            style="width: 100%"
+          />
+          <div class="text">Caption Text</div>
+        </div>
+
+        <div class="mySlides fade">
+          <img
+            src="https://file.hstatic.net/1000253775/file/banner_cuahang_f10e78f9d07d4627bf18d94aa9ce7644.jpg"
+            style="width: 100%"
+          />
+          <div class="text">Caption Two</div>
+        </div>
+
+        <div class="mySlides fade">
+          <img
+            src="https://file.hstatic.net/1000253775/file/banner_dk_03392e0cc94e4d659d466cbb5bf08b9d.jpg"
+            style="width: 100%"
+          />
+          <div class="text">Caption Three</div>
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">❮</a>
+        <a class="next" onclick="plusSlides(1)">❯</a>
+
+        <!-- Moved the dots container inside the slideshow container and repositioned with CSS -->
+        <div class="dots-container">
+          <span class="dot" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+          <span class="dot" onclick="currentSlide(3)"></span>
+          <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+      </div>
+    </section>
+    <!-- section-coupon -->
+    <section id="section-coupon">
+      <div class="section-coupon">
+        <div class="container" style="display: block !important">
+          <div class="coupon-top">
+            <h2 class="title-section">
+              <span>ưu đãi dành cho bạn</span>
+            </h2>
+          </div>
+          <div class="coupon-list">
+            <div class="item-list">
+              <div class="wd-coupon">
+                <div class="wd-coupon-left">
+                  <strong><i class="fa-light fa-gift"></i></strong>
+                </div>
+                <div class="wd-coupon-right">
+                  <div class="wd-coupon-right-top">
+                    <div class="coupon-title">
+                      <span class="Big-title">Giảm 10%</span>
+                      <small>Tối đa 10k(Số lượng có hạn)</small>
+                    </div>
+                  </div>
+                  <div class="wd-coupon-right-bottom">
+                    <div class="coupon-detail">
+                      <span
+                        >Mã:
+                        <strong>S10</strong>
+                      </span>
+                      <span>HSD: 30/07/2024</span>
+                    </div>
+                    <div class="coupon-copy">
+                      <button class="wd-coupon-copy" title="Sao chép">
+                        Sao chép mã
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wd-coupon">
+                <div class="wd-coupon-left">
+                  <strong><i class="fa-light fa-gift"></i></strong>
+                </div>
+                <div class="wd-coupon-right">
+                  <div class="wd-coupon-right-top">
+                    <div class="coupon-title">
+                      <span class="Big-title">Giảm 40%</span>
+                      <small>Tối đa 40k(Số lượng có hạn)</small>
+                    </div>
+                  </div>
+                  <div class="wd-coupon-right-bottom">
+                    <div class="coupon-detail">
+                      <span
+                        >Mã:
+                        <strong>S40</strong>
+                      </span>
+                      <span>HSD: 30/07/2024</span>
+                    </div>
+                    <div class="coupon-copy">
+                      <button class="wd-coupon-copy">Sao chép mã</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wd-coupon">
+                <div class="wd-coupon-left">
+                  <strong><i class="fa-light fa-gift"></i></strong>
+                </div>
+                <div class="wd-coupon-right">
+                  <div class="wd-coupon-right-top">
+                    <div class="coupon-title">
+                      <span class="Big-title">Giảm 60%</span>
+                      <small>Tối đa 60k(Số lượng có hạn)</small>
+                    </div>
+                  </div>
+                  <div class="wd-coupon-right-bottom">
+                    <div class="coupon-detail">
+                      <span
+                        >Mã:
+                        <strong>S60</strong>
+                      </span>
+                      <span>HSD: 30/07/2024</span>
+                    </div>
+                    <div class="coupon-copy">
+                      <button class="wd-coupon-copy">Sao chép mã</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wd-coupon">
+                <div class="wd-coupon-left">
+                  <strong><i class="fa-light fa-gift"></i></strong>
+                </div>
+                <div class="wd-coupon-right">
+                  <div class="wd-coupon-right-top">
+                    <div class="coupon-title">
+                      <span class="Big-title">Giảm 80%</span>
+                      <small>Tối đa 10k(Số lượng có hạn)</small>
+                    </div>
+                  </div>
+                  <div class="wd-coupon-right-bottom">
+                    <div class="coupon-detail">
+                      <span
+                        >Mã:
+                        <strong>S80</strong>
+                      </span>
+                      <span>HSD: 30/07/2024</span>
+                    </div>
+                    <div class="coupon-copy">
+                      <button class="wd-coupon-copy">Sao chép mã</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="view-more-wrapper">
+              <button
+                class="view-more-btn"
+                onclick="window.location.href='ma-khuyen-mai.html'"
+              >
+                Xem thêm
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section-product -->
+    <section id="section-marvel">
+      <div class="promo-banner">
+        <img
+          src="https://file.hstatic.net/1000253775/file/banner_flash_sale_pc.jpg"
+          alt="TỰ HÀO ĐẠI LỄ - ĐỒNG GIÁ 149K"
+          class="banner-img"
+        />
+      </div>
+
+      <div class="product-slider-container">
+        <button class="slider-nav-btn slider-prev">❮</button>
+        <div class="product-slider">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                <a href="/category.html">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee</a>
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                <a href="/category.html">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee</a>
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                src="/asset/picture/home/card-slide/item1.webp"
+                alt="Combo áo thun nam"
+                class="product-image"
+              />
+              <div class="image-overlay"></div>
+              <div class="search-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <div class="product-badge">TỰ HÀO Đại LỄ</div>
+            </div>
+
+            <div class="product-info">
+              <div class="product-title">
+                Combo 2 Áo Thun Nam Mặt Lạnh ICONDENIM Soft Tee
+              </div>
+              <div class="product-price">
+                <span class="current-price">149.000đ</span>
+                <span class="original-price">489.000đ</span>
+                <span class="discount-badge">-70%</span>
+                <div class="product-rating">Đã bán 173 sản phẩm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="slider-nav-btn slider-next">❯</button>
+        <div class="pagination">
+          <span class="pagination-dot active"></span>
+          <span class="pagination-dot"></span>
+          <span class="pagination-dot"></span>
+        </div>
+
+        <a href="#" class="see-all-btn">Xem tất cả »</a>
+      </div>
+    </section>
+    <!-- section-new-best -->
+    <section id="section-new-best" class="section-new-best">
+      <div class="banner">
+        <img
+          src="https://file.hstatic.net/1000253775/file/hangmoi_dk_d8d5e361b648414b8710dc6c5974959f.jpg"
+          alt="TÙ ĐỒ Mùa Hè - Summer Collection"
+        />
+      </div>
+
+      <div class="carousel-container">
+        <div class="nav-button prev-button">&#10094;</div>
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+          <!-- Product 5 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-item">
+            <div class="product-image">
+              <div class="product-block-image">
+                <img
+                  src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                  alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                />
+                <div class="image-overlay"></div>
+                <div class="search-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="discount-tag">-10%</div>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+              <div class="product-price">
+                <span class="current-price">289.000đ</span>
+                <span class="original-price">320.000đ</span>
+                <i
+                  class="fa-light fa-cart-shopping"
+                  title="Thêm vào giỏ hàng"
+                ></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-button next-button">&#10095;</div>
+      </div>
+
+      <a href="#" class="see-all-btn action-all-btn">Xem tất cả »</a>
+    </section>
+      <!-- section-new-best -->
+      <section id="section-new-best" class="section-new-best">
+        <div class="banner">
+          <img
+            src="https://file.hstatic.net/1000253775/file/hangmoi_dk_d8d5e361b648414b8710dc6c5974959f.jpg"
+            alt="TÙ ĐỒ Mùa Hè - Summer Collection"
+          />
+        </div>
+  
+        <div class="carousel-container">
+          <div class="nav-button prev-button">&#10094;</div>
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 6 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-button next-button">&#10095;</div>
+        </div>
+  
+        <a href="#" class="see-all-btn action-all-btn">Xem tất cả »</a>
+      </section>
+
+      <section id="section-new-best" class="section-new-best">
+        <div class="banner">
+          <img
+            src="https://file.hstatic.net/1000253775/file/hangmoi_dk_d8d5e361b648414b8710dc6c5974959f.jpg"
+            alt="TÙ ĐỒ Mùa Hè - Summer Collection"
+          />
+        </div>
+  
+        <div class="carousel-container">
+          <div class="nav-button prev-button">&#10094;</div>
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 6 -->
+            <div class="product-item">
+              <div class="product-image">
+                <div class="product-block-image">
+                  <img
+                    src="/asset/picture/home/menu-list/Ao-nam/img1.webp"
+                    alt="Áo Thun Nam ICONDENIM Vintage Printed"
+                  />
+                  <div class="image-overlay"></div>
+                  <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <div class="discount-tag">-10%</div>
+                </div>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Áo sơ mi trắng classic CTXDXN123455</h3>
+                <div class="product-price">
+                  <span class="current-price">289.000đ</span>
+                  <span class="original-price">320.000đ</span>
+                  <i
+                    class="fa-light fa-cart-shopping"
+                    title="Thêm vào giỏ hàng"
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nav-button next-button">&#10095;</div>
+        </div>
+  
+        <a href="#" class="see-all-btn action-all-btn">Xem tất cả »</a>
+      </section>
+  <!-- section_collection_default -->
+  <section class="section-collection">
+    <div class="container">
+      <div class="collection-row">
+        .
+        <!-- ÁO THUN Column -->
+        <div class="collection-column">
+          <div class="collection-header">
+            <h2 class="collection-title">ÁO THUN</h2>
+            <a href="#" class="view-all-btn">Xem tất cả »</a>
+          </div>
+          
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- ÁO POLO Column -->
+        <div class="collection-column">
+          <div class="collection-header">
+            <h2 class="collection-title">ÁO POLO</h2>
+            <a href="#" class="view-all-btn">Xem tất cả »</a>
+          </div>
+          
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+
+  <section class="section-collection">
+    <div class="container">
+      <div class="collection-row">
+        .
+        <!-- QUẦN SHORT Column -->
+        <div class="collection-column">
+          <div class="collection-header">
+            <h2 class="collection-title">QUẦN SHORT</h2>
+            <a href="#" class="view-all-btn">Xem tất cả »</a>
+          </div>
+          
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- QUẦN JEAN Column -->
+        <div class="collection-column">
+          <div class="collection-header">
+            <h2 class="collection-title">QUẦN JEAN</h2>
+            <a href="#" class="view-all-btn">Xem tất cả »</a>
+          </div>
+          
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Product 3 -->
+            <div class="product-item">
+              <div class="product-image">
+                <a href="#" class="product-link">
+                  <img src="/asset/picture/home/menu-list/aside-list/ao so mi/1.jpg" alt="Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM">
+                  <div class="sale-tag">Sale</div>
+                  <div class="quick-view-btn">
+                    <i class="fa-regular fa-cart-plus" title="Thêm vào giỏ hàng"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">
+                  <a href="#">Áo Thun Nam ICONDENIM TỰ HÀO VIỆT NAM</a>
+                </h3>
+                <div class="product-price">
+                  <span class="current-price">314.000₫</span>
+                  <span class="original-price">349.000₫</span>
+                  <span class="discount-label">10%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+
+
+       <!-- footer -->
+       <footer id="footer" class="footer-header">
+        <div class="container">
+          <div class="footer-top">
+            <div class="footer-left">
+              <div class="footer-text">
+                <h3>Đăng ký nhận tin</h3>
+              </div>
+              <div class="form-email">
+                <form action="" class="contact-form">
+                  <input
+                    type="email"
+                    name="form_type"
+                    value=""
+                    placeholder="Nhập email của bạn"
+                    autocomplete="on"
+                  />
+                  <button class="btn" type="submit">
+                    <i class="fa-light fa-paper-plane"></i>
+                    Đăng Ký
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="footer-right">
+              <div class="title-right-text footer-text">
+                <h3>Kết nối với chúng tôi</h3>
+              </div>
+              <ul class="social-footer">
+                <li class="facebook">
+                  <a href="" rel="nofollow">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                </li>
+                <li class="twitter">
+                  <a href="" rel="nofollow">
+                    <i class="fa-brands fa-twitter"></i>
+                  </a>
+                </li>
+                <li class="instagram">
+                  <a href="" rel="nofollow">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </li>
+                <li class="google">
+                  <a href="" rel="nofollow">
+                    <i class="fa-brands fa-google-plus-g"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-content"></div>
+          <div class="footer-bottom"></div>
+        </div>
+      </footer>
+      <footer id="footer-content" class="footer-content">
+        <div class="zn-footer-content">
+          <div class="container" style="display: block;">
+            <div class="row">
+              <div class="col-l-3 c-12 widget-footer m-12">
+                <div class="title-footer-content">Giới thiệu</div>
+                <div class="content-footer">
+                  <div class="col-l-12 col-l-12">
+                    <p>
+                      Thương hiệu thời trang nam cao cấp, hướng đến xây dựng
+                      phong cách thời trang lịch lãm, sang trọng cho phái mạnh.
+                      Sản phẩm mẫu mã đa dạng, hệ thống phân phối bán buôn, bán
+                      lẻ, đại lý, cửa hàng và TTTM trên toàn quốc.
+                    </p>
+                    <div class="address-footer">
+                      <ul>
+                        <li class="contact-1">
+                          <i class="fa-light fa-location-dot"></i>
+                          20/235 Bà Triệu,P.Phú Nhuận,TP.Huế
+                        </li>
+                        <li class="contact-2">
+                          <i class="fa-light fa-phone"></i>
+                          0932335949
+                        </li>
+                        <li class="contact-3">
+                          <i class="fa-light fa-envelope"></i>
+                          Donganh913@gmail.com
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-l-3 c-12 widget-footer m-12">
+                <div class="title-footer-content">Hỗ trợ khách hàng</div>
+                <div class="content-footer">
+                  <ul class="footerNav">
+                    <li class="item"><a href=""> Hướng dẫn mua hàng </a></li>
+                    <li class="item"><a href=""> Điều khoản sử dụng </a></li>
+                    <li class="item"><a href=""> Chính sách đổi trả </a></li>
+                    <li class="item"><a href=""> Chính sách bảo mật </a></li>
+                    <li class="item"><a href=""> Chính sách thanh toán </a></li>
+                    <li class="item"><a href="">Chính sách sử dụng</a></li>
+                    <li class="item">
+                      <a href=""> Chính sách thẻ thành viên </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-l-3 c-12 m-12">
+                <div class="title-footer-content">Hệ thống Cửa hàng</div>
+                <div class="content-footer">
+                  <div class="col-l-12 col-l-12">
+                    <div class="address-footer">
+                      <ul>
+                        <li class="contact-1">
+                          <i class="fa-regular fa-circle-location-arrow"></i>
+                          297/3 Tô Hiến Thành, Phường 13, Quận 10, TP Hồ Chí
+                          Minh
+                        </li>
+                        <li class="contact-2">
+                          <i class="fa-regular fa-circle-location-arrow"></i>
+                          297/3 Tô Hiến Thành, Phường 13, Quận 10, TP Hồ Chí
+                          Minh
+                        </li>
+                        <li class="contact-3">
+                          <i class="fa-regular fa-circle-location-arrow"></i>
+                          297/3 Tô Hiến Thành, Phường 13, Quận 10, TP Hồ Chí
+                          Minh
+                        </li>
+                        <li class="contact-3">
+                          <i class="fa-regular fa-circle-location-arrow"></i>
+                          297/3 Tô Hiến Thành, Phường 13, Quận 10, TP Hồ Chí
+                          Minh
+                        </li>
+                      </ul>
+                      <div class="address-footer-store">
+                        <a href="Cuahang.html"
+                          >Xem tất cả cửa hàng
+                          <i class="fa-solid fa-angles-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-l-3 c-12 widget-footer m-12">
+                <div class="title-footer-content">Phương thức thanh toán</div>
+                <div class="content-footer">
+                  <div class="col-l-12 col-l-12">
+                    <div class="payment-methold">
+                      <div class="footer-payment">
+                        <img src="picture/logo/pay/payment.svg" alt="" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="content-footer-bottom">Bản quyền thuộc về 130STORE</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  
+
+
+  <!-- fixed-action-btn toggle-list -->
+    <div class="fab-container">
+      <div class="fab-options">
+        <div class="fab-option phone-black" onclick="window.location.href='tel:+1234567890'">
+          <i class="fas fa-phone"></i>
+          <span class="fab-label">Gọi ngay 0932335949</span>
+        </div>
+  
+        <div class="fab-option messenger" onclick="window.open('https://m.me/yourpageusername')">
+          <i class="fab fa-facebook-messenger"></i>
+          <span class="fab-label">Facebook Messenger</span>
+        </div>
+        <div class="fab-option zalo" onclick="window.open('https://zalo.me/yourphonenumber')">
+          <span style="color: white; font-weight: bold; font-size: 14px;">Zalo</span>
+          <span class="fab-label">Zalo</span>
+        </div>
+      </div>
+      <div class="fab-main">
+        <i class="fas fa-plus"></i>
+      </div>
+    </div>
+
+    <!-- MOdal -->
+
+
+    <div class="modal hidden" id="productModal">
+        <div class="modal-content">
+            <button class="close-button" onclick="closeModal()">✕</button>
+
+            <div class="product-gallery">
+                <img
+                    src="https://via.placeholder.com/400x300/8FBC8F/FFFFFF?text=Quan+Dui+Nam"
+                    alt="Quần Short Nam ICONDENIM"
+                    class="product-image-large"
+                />
+            </div>
+
+            <div class="product-details">
+                <h2 class="product-title-large">
+                    Quần Đùi Nam ICONDENIM Adventure Garment-Dye
+                </h2>
+                <div class="product-sku">
+                    SKU: QSID0222-01
+                    <span class="in-stock">Còn hàng</span>
+                </div>
+
+                <div class="price-large">
+                    386,000₫
+                    <span class="original-price-large">429,000₫</span>
+                </div>
+
+                <div class="color-section">
+                    <div class="section-title">Màu sắc: Be-0222</div>
+                    <div class="color-options">
+                        <div class="color-option active">
+                            <img src="https://via.placeholder.com/30x30/F5F5DC/000000?text=B" alt="Beige" />
+                        </div>
+                        <div class="color-option">
+                            <img src="https://via.placeholder.com/30x30/8B4513/FFFFFF?text=B" alt="Brown" />
+                        </div>
+                        <div class="color-option">
+                            <img src="https://via.placeholder.com/30x30/808000/FFFFFF?text=O" alt="Olive" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="size-section">
+                    <div class="section-title">Kích thước: 29</div>
+                    <div class="size-options">
+                        <div class="size-option active">29</div>
+                        <div class="size-option">30</div>
+                        <div class="size-option">31</div>
+                        <div class="size-option">32</div>
+                        <div class="size-option">34</div>
+                        <div class="size-option">36</div>
+                    </div>
+                </div>
+
+                <div class="quantity-section">
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" onclick="decreaseQuantity()">-</button>
+                        <input type="text" class="quantity-input" value="1" id="quantityInput" />
+                        <button class="quantity-btn" onclick="increaseQuantity()">+</button>
+                    </div>
+                </div>
+
+                <button class="add-to-cart">Thêm vào giỏ</button>
+
+                <div class="view-details">
+                    <a href="/category.html">Xem chi tiết »</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<script>
+//search results
+  const searchInput = document.getElementById("searchInput");
+  const searchResults = document.getElementById("searchResults");
+
+  const dummyData = [
+    "Điện thoại iPhone 15",
+     "Điện thoại iPhone 15",
+      "Điện thoại iPhone 15",
+       "Điện thoại iPhone 15",
+        "Điện thoại iPhone 15",
+         "Điện thoại iPhone 15",
+    "Laptop Dell XPS",
+    "Tai nghe Bluetooth",
+    "Áo khoác nam",
+    "Giày thể thao nữ"
+  ];
+
+  searchInput.addEventListener("input", function () {
+    const query = this.value.trim().toLowerCase();
+    if (query) {
+      const matched = dummyData.filter(item =>
+        item.toLowerCase().includes(query)
+      );
+      showResults(matched);
+    } else {
+      searchResults.style.display = "none";
+    }
+  });
+
+  function showResults(results) {
+    if (results.length === 0) {
+      searchResults.innerHTML = "<p>Không tìm thấy kết quả</p>";
+    } else {
+      searchResults.innerHTML = results
+        .map(item => `<p>${item}</p>`)
+        .join("");
+    }
+    searchResults.style.display = "block";
+  }
+
+  // Ẩn kết quả khi click ra ngoài
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".search-bar")) {
+      searchResults.style.display = "none";
+    }
+  });
+
+
+
+//shopping cart list
+    function openCartModal() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeCartModal(event) {
+            // Only close if clicking on overlay or close button
+            if (event && event.target !== event.currentTarget && !event.target.classList.contains('close-btn')) {
+                return;
+            }
+            
+            const modal = document.getElementById('cartModal');
+            modal.classList.remove('show');
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }
+
+        // Close modal when pressing Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeCartModal();
+            }
+        });
+
+        // Example function to update cart count
+        function updateCartCount(count) {
+            const cartBadge = document.querySelector('.cart-count');
+            cartBadge.textContent = count;
+            
+            if (count > 0) {
+                cartBadge.style.display = 'flex';
+            } else {
+                cartBadge.style.display = 'flex'; // Always show for demo
+            }
+        }
+</script>
+
+</script>
+    <script src="/asset/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/asset/font/font-awesome-pro-v6-6.2.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="/asset/css/category.css" />
+    <link rel="stylesheet" href="/asset/css/Responsive.css" />
+    <link rel="stylesheet" href="/asset/css/main.css" />
+    <title>chi tiết sản phẩm</title>
+  </head>
+  <body>
+    <!-- Header Top (Black Bar) -->
+
+    <header class="header-top">
+      <div class="container">
+        <div class="logo">
+          <img src="/asset/picture/logo/logo.png" alt="Logo" />
+        </div>
+
+        <div class="search-bar">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Bạn đang tìm gì..."
+          />
+          <button class="search-btn"><i class="fa fa-search"></i></button>
+        </div>
+
+        <div class="user-actions">
+          <a href="#" class="action-item">
+            <i class="fa-regular fa-map-location-dot icon"></i>
+            Cửa hàng
+          </a>
+          <a href="#" class="action-item">
+            <i class="fa-regular fa-user icon"></i>
+            Đăng nhập
+          </a>
+          <a href="/giohang.html" class="action-item cart-icon">
+            <i class="fa-regular fa-cart-shopping icon"></i>
+            <span class="cart-count">0</span>
+            Giỏ hàng
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+      <ul class="nav-menu">
+        <li>
+          <a href="#">
+            <span class="icon-pin"> </span>
+            HÀNG MỚI
+            <span class="new-tag">NEW</span>
+          </a>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#"> SẢN PHẨM <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Tất cả sản phẩm</a></li>
+            <li><a href="#">🔥 Hàng bán chạy</a></li>
+            <li class="has-submenu">
+              <a href="#">ÁO <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">Áo thun</a></li>
+                <li><a href="#">Áo polo</a></li>
+                <li><a href="#">Áo sơ mi</a></li>
+                <li><a href="#">Áo khoác</a></li>
+                <li><a href="#">Áo nỉ - Sweater</a></li>
+                <li><a href="#">Áo ba lỗ</a></li>
+                <li><a href="#">Áo hoodie</a></li>
+                <li><a href="#">Áo len</a></li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <a href="#">Quần <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">Quần JEAN</a></li>
+                <li><a href="#">QUẦN SHORT polo</a></li>
+                <li><a href="#">QUÀN TÂY</a></li>
+                <li><a href="#">QUẦN KAKI</a></li>
+                <li><a href="#">QUẦN DÀI</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Set quần áo</a></li>
+            <li><a href="#">Đồ lót - Boxer</a></li>
+            <li class="has-submenu">
+              <a href="#">Phụ kiện <i class="fa-light fa-chevron-right"></i></a>
+              <ul class="dropdown-submenu">
+                <li><a href="#">NÓN</a></li>
+                <li><a href="#">MẮT KÍNH</a></li>
+                <li><a href="#">THẮT LƯNG</a></li>
+                <li><a href="#">BALO</a></li>
+                <li><a href="#">VÍ</a></li>
+                <li><a href="#">GIÀY DÉP</a></li>
+                <li><a href="#">VỚ</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#"> ÁO NAM <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Áo thun</a></li>
+            <li><a href="#">Áo polo</a></li>
+            <li><a href="#">Áo sơ mi</a></li>
+            <li><a href="#">Áo khoác</a></li>
+            <li><a href="#">Áo nỉ - Sweater</a></li>
+            <li><a href="#">Áo ba lỗ</a></li>
+            <li><a href="#">Áo hoodie</a></li>
+            <li><a href="#">Áo len</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#"> Quần nam <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Quần JEAN</a></li>
+            <li><a href="#">QUẦN SHORT polo</a></li>
+            <li><a href="#">QUÀN TÂY</a></li>
+            <li><a href="#">QUẦN KAKI</a></li>
+            <li><a href="#">QUẦN DÀI</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#"> Phụ kiện <i class="fa-light fa-chevron-down"></i> </a>
+          <ul class="dropdown-menu">
+            <li><a href="#">NÓN</a></li>
+            <li><a href="#">MẮT KÍNH</a></li>
+            <li><a href="#">THẮT LƯNG</a></li>
+            <li><a href="#">BALO</a></li>
+            <li><a href="#">VÍ</a></li>
+            <li><a href="#">GIÀY DÉP</a></li>
+            <li><a href="#">VỚ</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#"> TIN THỜI TRANG </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="breadcrumb">
+      <a href="/index.html">Trang chủ</a> <span>›</span>
+      <a href="#">Sản phẩm</a>
+      <span>›</span>
+      <a href="#">Sơ mi ngắn tay</a>
+    </div>
+    <div class="container" style="gap: 0">
+      <div class="product-gallery">
+        <img
+          src="/asset/picture/home/aonam/ao-polo-icondenim-orgnls__9__9fc31c5f3d09451982ad113b717b9700_1024x1024.webp"
+          class="main-image"
+          alt="Áo Polo Nam ICONDENIM"
+        />
+        <div class="thumbnail-container">
+          <img
+            src="/asset/picture/home/aonam/ao-polo-icondenim-orgnls__9__9fc31c5f3d09451982ad113b717b9700_1024x1024.webp"
+            class="thumbnail"
+            alt="Thumbnail 1"
+          />
+          <img
+            src="/asset/picture/home/aonam/polo-Photoroom.png"
+            class="thumbnail"
+            alt="Thumbnail 2"
+          />
+          <img
+            src="/asset/picture/home/aonam/ao-polo-icondenim-orgnls__4__95594ce537874b64869dcb67cb27354c_compact.webp"
+            class="thumbnail"
+            alt="Thumbnail 3"
+          />
+          <img
+            src="/asset/picture/home/aonam/ao-polo-icondenim-orgnls__10__7c5dfe7184e24e26a4e7594162976b3f_compact.webp"
+            class="thumbnail"
+            alt="Thumbnail 4"
+          />
+          <img
+            src="/asset/picture/home/aonam/polo_regular_57932235960847dc8f73137aa08591ca_compact.webp"
+            class="thumbnail"
+            alt="Thumbnail 5"
+          />
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h1 class="product-title">
+          Áo Polo Nam ICONDENIM Mixed Fabric Takes
+          <span class="new-label">NEW</span>
+        </h1>
+        <div class="product-id">
+          <span>Code: Áo Polo | </span>
+          <span>MSP: PLNZ222-01</span>
+        </div>
+        <div class="product-price">399.000₫</div>
+
+        <div class="delivery-info">
+          <p>🚚 MIỄN PHÍ VẬN CHUYỂN</p>
+          <p>📍 Nhận cho MIỀN BẮC (25/05-27/05 HÔM NAY)</p>
+          <p>📍 Nhận cho MIỀN NAM (27/05-29/05)</p>
+          <p>📍 Nhận cho MIỀN TRUNG (26/05-28/05)</p>
+          <p>📍 Nhận cho MIỀN TÂY (27/05-29/05 TỚI THÔI)</p>
+          <p>⛔FREESHIP* đơn từ 250K</p>
+        </div>
+
+        <div class="size-selection">
+          <div class="size-title">Kích thước: S</div>
+          <div class="size-buttons">
+            <div class="size-btn active">S</div>
+            <div class="size-btn">M</div>
+            <div class="size-btn">L</div>
+            <div class="size-btn">XL</div>
+          </div>
+        </div>
+        <div class="quantity">
+          <div class="quantity-title">Số lượng</div>
+          <div class="quantity-selector">
+            <div class="quantity-btn">-</div>
+            <input type="text" class="quantity-input" value="1" />
+            <div class="quantity-btn">+</div>
+          </div>
+        </div>
+        <div class="action-buttons">
+          <button class="add-cart-btn">THÊM VÀO GIỎ</button>
+          <button class="buy-now-btn">MUA NGAY</button>
+        </div>
+
+        <div class="service-info">
+          <div class="service-item">
+            <div class="service-icon">🚚</div>
+            <p>Giao hàng nhanh chóng trong vòng 2-3 ngày</p>
+          </div>
+          x
+          <div class="service-item">
+            <div class="service-icon">🔄</div>
+            <p>Đổi trả sản phẩm miễn phí trong vòng 30 ngày</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🛡️</div>
+            <p>Bảo hành trọng trong 30 ngày</p>
+          </div>
+        </div>
+
+        <div class="service-info">
+          <div class="service-item">
+            <div class="service-icon">📞</div>
+            <p>Hotline 24/7: 123-456-789 Tư vấn miễn phí</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">🏬</div>
+            <p>100+ cửa hàng trên toàn quốc</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">⭐</div>
+            <p>Thương hiệu UY TÍN hàng đầu</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-buttons">
+          <div class="tab-btn active">MÔ TẢ</div>
+          <div class="tab-btn">CHÍNH SÁCH GIAO HÀNG</div>
+          <div class="tab-btn">CHÍNH SÁCH ĐỔI HÀNG</div>
+        </div>
+        <div class="tab-content">
+          <h2>160°STORE - Áo Polo Nam ICONDENIM Mixed Fabric Takes</h2>
+          <ul class="product-details">
+            <li>Chất liệu: Cotton cá sấu</li>
+            <li>Form: Regular</li>
+          </ul>
+
+          <div class="feature-box">
+            <div class="feature-title">📝 CHẤT VẢI CỰC CẢ SẮU BAO XỊN</div>
+            <div class="feature-content">
+              Với cotton cá sấu chất lượng cao, đảm bảo độ thoáng mát, thấm hút
+              mồ hôi tốt, xử lý nhanh chóng các vết bẩn. Chất vải mịn không bai
+              màu bong tróc hay phai màu, màu vẫn đẹp như mới khi giặt nhiều
+              lần. Đây là chất vải rất được ưa chuộng trên thị trường.
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-title">
+              📐 THIẾT KẾ ẨN TƯỢNG, ĐỘC MƠI CỰC DƯ
+            </div>
+            <div class="feature-content">
+              Thiết kế theo phong cách hiện đại với sự kết hợp tinh tế của màu
+              sắc phối với nhau, tạo nên một sản phẩm mang đậm cá tính và thể
+              hiện sự trẻ trung. Phù hợp với cả trang phục công sở hay dạo phố.
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-title">
+              👕 FORM REGULAR VỪA VẶN, CHỈNH CHU ĐỦ MỌI VÓNG
+            </div>
+            <div class="feature-content">
+              Thiết kế theo kiểu regular vừa vặn cơ thể thoải mái, vừa thích hợp
+              đi làm, vừa đẹp form. Dễ mix đồ và mặc trong nhiều dịp khác nhau.
+              Với form áo này thì may có fit ôm, không quá rộng cũng ôm sát
+              đường nét cơ thể để đạt đến điểm hoàn hảo.
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px">
+            <img src="https://placeholder.com/100x30" alt="PLNZ222" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Xử lý sự kiện click cho các nút size
+      const sizeButtons = document.querySelectorAll(".size-btn");
+      const sizeTitle = document.querySelector(".size-title");
+
+      sizeButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          // Loại bỏ class active từ tất cả các nút
+          sizeButtons.forEach((btn) => btn.classList.remove("active"));
+          // Thêm class active cho nút được click
+          button.classList.add("active");
+          // Cập nhật tiêu đề size
+          const selectedSize = button.textContent;
+          sizeTitle.innerHTML = `Kích thước: ${selectedSize}`;
+        });
+      });
+
+      // Xử lý sự kiện click cho các nút số lượng
+      const minusBtn = document.querySelector(".quantity-btn:first-child");
+      const plusBtn = document.querySelector(".quantity-btn:last-child");
+      const quantityInput = document.querySelector(".quantity-input");
+
+      minusBtn.addEventListener("click", () => {
+        let value = parseInt(quantityInput.value);
+        if (value > 1) {
+          quantityInput.value = value - 1;
+        }
+      });
+
+      plusBtn.addEventListener("click", () => {
+        let value = parseInt(quantityInput.value);
+        quantityInput.value = value + 1;
+      });
+
+      // Xử lý sự kiện click cho các tab
+      const tabButtons = document.querySelectorAll(".tab-btn");
+
+      tabButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          // Loại bỏ class active từ tất cả các nút tab
+          tabButtons.forEach((btn) => btn.classList.remove("active"));
+          // Thêm class active cho nút tab được click
+          button.classList.add("active");
+          // Thay đổi nội dung tab nếu cần
+          // Đây chỉ là demo nên chưa xử lý chuyển đổi nội dung tab
+        });
+      });
+
+      // Xử lý sự kiện click cho thumbnails
+      const thumbnails = document.querySelectorAll(".thumbnail");
+      const mainImage = document.querySelector(".main-image");
+
+      thumbnails.forEach((thumbnail) => {
+        thumbnail.addEventListener("click", () => {
+          mainImage.src = thumbnail.src.replace("60x60", "600x400");
+        });
+      });
+    </script>
+  </body>
+</html>

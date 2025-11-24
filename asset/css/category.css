@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+a {
+  color: black;
+}
+.breadcrumb {
+  margin: 10px 10px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.product-gallery {
+  width: 50%;
+  padding-right: 20px;
+}
+
+.main-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+
+.thumbnail-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.thumbnail {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.product-info {
+  width: 50%;
+  padding-left: 20px;
+  background: #fff;
+}
+
+.product-title {
+  font-size: 22px !important;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  margin: 10px 0px 6px !important;
+}
+
+.new-label {
+  background-color: #4caf50;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-left: 10px;
+}
+
+.product-id {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.product-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #d0021b;
+  margin-bottom: 20px;
+}
+
+.delivery-info {
+  border: 1px dashed #666;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.delivery-info p {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.delivery-info p:first-child {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.size-selection {
+  margin-bottom: 20px;
+}
+
+.size-title {
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.size-guide {
+  font-size: 12px;
+  color: #007bff;
+  text-decoration: underline;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.size-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.size-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.size-btn.active {
+  border: 2px solid #d0021b;
+  color: #d0021b;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.quantity-btn {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.quantity-input {
+  width: 50px;
+  height: 30px;
+  border: 1px solid #ddd;
+  text-align: center;
+  margin: 0 5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-cart-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: #d0021b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.buy-now-btn {
+  flex: 1;
+  padding: 12px;
+  background-color: #fff;
+  color: #d0021b;
+  border: 1px solid #d0021b;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.service-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 25%;
+  text-align: center;
+  font-size: 12px;
+}
+
+.service-icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.tabs {
+  width: 100%;
+  margin-top: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab-buttons {
+  display: flex;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-bottom: none;
+  margin-right: 5px;
+}
+
+.tab-btn.active {
+  border-bottom: 2px solid white;
+  position: relative;
+  top: 1px;
+}
+
+.tab-content {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-top: none;
+  background: #fff;
+}
+
+.product-details {
+  list-style-type: none;
+}
+
+.product-details li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.product-details li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+}
+
+.feature-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.feature-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.feature-content {
+  font-size: 14px;
+  line-height: 1.5;
+}
